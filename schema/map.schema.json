@@ -181,7 +181,7 @@
             "id"
           ],
           "additionalProperties": false,
-          "description": "A custom basemap: one of squidmaps' basemaps with its colors and layers changed, saved to someone's account. Changes to it reach the maps that use it."
+          "description": "A custom basemap: one of squidmaps' basemaps with its colors and layers changed, saved to the map owner's account (a map can't use anyone else's). Changes to it reach the maps that use it."
         },
         {
           "type": "object",

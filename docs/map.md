@@ -1,6 +1,6 @@
 # Map
 
-_Last updated November 25, 2026_
+_Last updated December 2, 2026_
 
 > A map is one JSON object, holding its own fields and its features.
 
@@ -66,6 +66,73 @@ visitors to the picture: `bounds` and `initialBounds` are the picture's. This on
 Pictures are uploaded in the editor, so image maps are made there rather
 than through the API or an AI assistant.
 
+## Custom basemaps
+
+A `"CUSTOM"` basemap names a [custom basemap](https://squidmaps.io/docs/custom-basemaps) saved
+to the map owner's account by its `id`. A map can't use anyone else's. Its colors and layers aren't in the
+map document. To carry them with it, add `customBasemap` beside the map's
+other fields, with the basemap's definition. A map exported from the
+editor has it, and so can a map sent to the
+[ephemeral maps API](https://squidmaps.io/docs/api/ephemeral-maps#with-a-custom-basemap).
+
+```json
+{
+  "name": "Harbor ferries",
+  "basemap": { "type": "CUSTOM", "labelVisibility": false },
+  "customBasemap": {
+    "name": "Blueprint",
+    "base": "dark",
+    "customizations": {
+      "land": { "color": "#0B2A55" },
+      "water": { "color": "#061A38" },
+      "buildings": { "visible": false },
+      "streets": { "color": "#3A6EA5", "opacity": 0.6 }
+    }
+  },
+  "features": []
+}
+```
+
+| Field | What it is |
+| --- | --- |
+| `name` | What the basemap is called, up to 60 characters. Required. |
+| `description` | What it's for, up to 500 characters. |
+| `base` | The basemap it starts from: `streets`, `light`, `gray` or `dark`. Required. |
+| `customizations` | What it changes, by control. Each control can have a `color` (`"#RRGGBB"`), an `opacity` from 0 to 1, and `visible`, as the table below says. Required, and can be `{}`. |
+
+With `customBasemap`, the map's `basemap` can name the saved basemap by
+its `id`, as an exported map does. It can also leave the `id` out, or
+leave `basemap` out altogether, for a basemap that isn't saved yet. Either
+way, `opacity` and `labelVisibility` stay on the map's `basemap`.
+
+Customizations change the basemap they start from: anything you leave out
+keeps its color in that basemap. Some controls do nothing on some basemaps,
+which don't draw what they style:
+
+| Control | What it styles | Can change | Does nothing on |
+| --- | --- | --- | --- |
+| `land` | Land | `color` |  |
+| `water` | Water | `color`, `opacity` |  |
+| `parks` | Parks and nature | `color`, `opacity` |  |
+| `beaches` | Beaches and sand | `color` |  |
+| `areas` | Built-up areas | `color`, `opacity`, `visible` |  |
+| `buildings` | Buildings | `color`, `opacity`, `visible` |  |
+| `highways` | Highways | `color`, `opacity`, `visible` |  |
+| `major_roads` | Major roads | `color`, `opacity`, `visible` |  |
+| `streets` | Streets | `color`, `opacity`, `visible` |  |
+| `road_outlines` | Road outlines | `color` |  |
+| `railways` | Railways | `color`, `opacity`, `visible` |  |
+| `boundaries` | Boundaries | `color`, `opacity`, `visible` |  |
+| `country_labels` | Countries and states | `color`, `visible` |  |
+| `city_labels` | Cities and towns | `color`, `visible` |  |
+| `neighborhood_labels` | Neighborhoods and islands | `color`, `visible` |  |
+| `street_labels` | Street names | `color`, `visible` |  |
+| `water_labels` | Water names | `color`, `visible` |  |
+| `address_labels` | House numbers | `color`, `visible` |  |
+| `label_outlines` | Label outlines | `color` |  |
+| `shields` | Highway shields | `visible` |  |
+| `pois` | Points of interest | `color`, `visible` | Light, Gray, Dark |
+
 ## Types
 
 The objects inside a map. Where a type has several forms, one field (like
@@ -88,7 +155,7 @@ One of squidmaps' own basemaps, by name.
 
 #### `type: "CUSTOM"`
 
-A custom basemap: one of squidmaps' basemaps with its colors and layers changed, saved to someone's account. Changes to it reach the maps that use it.
+A custom basemap: one of squidmaps' basemaps with its colors and layers changed, saved to the map owner's account (a map can't use anyone else's). Changes to it reach the maps that use it.
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
