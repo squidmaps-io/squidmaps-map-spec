@@ -4,8 +4,6 @@ _Last updated December 2, 2026_
 
 > A map is one JSON object, holding its own fields and its features.
 
-> **Beta:** squidmaps is in beta. Features, the map spec and these docs may change without notice, and things may occasionally break. Export a copy of any map that matters to you, and tell us when something isn't right: use Beta feedback, or email support@squidmaps.io.
-
 ## Fields
 
 | Field | Type | Required | Description |

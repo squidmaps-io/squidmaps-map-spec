@@ -4,8 +4,6 @@ _Last updated November 12, 2026_
 
 > Each feature is a GeoJSON Feature with a string id. Its properties hold its details, what visitors get from it, and how it's drawn.
 
-> **Beta:** squidmaps is in beta. Features, the map spec and these docs may change without notice, and things may occasionally break. Export a copy of any map that matters to you, and tell us when something isn't right: use Beta feedback, or email support@squidmaps.io.
-
 ## Geometry
 
 Points, lines and polygons, their Multi- forms, and geometry collections, as

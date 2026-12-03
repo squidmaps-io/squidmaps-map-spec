@@ -4,8 +4,6 @@ _Last updated October 24, 2026_
 
 > The squidmaps map spec is an open JSON format that describes a whole map in one document: its data, styles, popups, legend, basemap and view. Its features are GeoJSON, so any GeoJSON tool can read them.
 
-> **Beta:** squidmaps is in beta. Features, the map spec and these docs may change without notice, and things may occasionally break. Export a copy of any map that matters to you, and tell us when something isn't right: use Beta feedback, or email support@squidmaps.io.
-
 ## What's in a map
 
 Every squidmaps map is one JSON document: its name and description, its
