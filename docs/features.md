@@ -1,6 +1,6 @@
 # Features
 
-_Last updated November 12, 2026_
+_Last updated December 8, 2026_
 
 > Each feature is a GeoJSON Feature with a string id. Its properties hold its details, what visitors get from it, and how it's drawn.
 
@@ -365,7 +365,7 @@ type back restores it.
 | `@label-text` | `string \| number` | None | What the label says, when it isn't the feature's name: a count on a cluster map, say, a short code, or a route number. A number is shown as written. Without one, or when it's blank, the label is the name. |
 | `@label-size` | `number` (8 to 36) | `13` | The text's size in pixels. |
 | `@label-color` | `Color` | `"#12312C"` | The text's color. Its halo, when it has one, is white or dark ink, to contrast. |
-| `@label-placement` | `"top" \| "right" \| "center"` | `"top"` | Points only: centered above the point, to its right, or centered on it. "center" suits a short label like a count on a circle: size the circle to fit it. A line's label follows the line, and an area's sits inside it, where there's most room. |
+| `@label-placement` | `"top" \| "right" \| "bottom" \| "left" \| "center"` | `"top"` | Points only: centered above the point, to its right, centered below it, to its left, or centered on it. "center" suits a short label like a count on a circle: size the circle to fit it. A line's label follows the line, and an area's sits inside it, where there's most room. |
 | `@label-weight` | `"regular" \| "semibold" \| "bold" \| "black"` | `"bold"` | How heavy the text is. Lines' and areas' labels come in two weights: regular, and a medium weight for the rest. |
 | `@label-offset` | `number` (-30 to 30) | `0` | Lines only: how far the label sits from its line, in pixels. Positive is above the line as the label reads, negative below, and 0 on the line, over it. Beside a thick line, use at least half its width plus half the text's size. |
 | `@label-halo` | `boolean` | `true` | Whether the text has a halo in white or dark ink, to stand out on the basemap. A label centered on a circle reads better without one. |
@@ -379,7 +379,20 @@ type back restores it.
     "id": "label-1",
     "geometry": {
       "type": "Point",
-      "coordinates": [-73.9579, 40.7745]
+      "coordinates": [-73.9591, 40.7745]
+    },
+    "properties": {
+      "name": "To the left",
+      "@show-label": true,
+      "@label-placement": "left"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "label-2",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-73.9567, 40.7745]
     },
     "properties": {
       "name": "Above",
@@ -388,31 +401,32 @@ type back restores it.
   },
   {
     "type": "Feature",
-    "id": "label-2",
+    "id": "label-3",
     "geometry": {
       "type": "Point",
-      "coordinates": [-73.9555, 40.7745]
+      "coordinates": [-73.9543, 40.7745]
+    },
+    "properties": {
+      "name": "Below, bigger, in color",
+      "@show-label": true,
+      "@label-placement": "bottom",
+      "@label-size": 17,
+      "@label-weight": "black",
+      "@label-color": "#C2473A",
+      "@fill": "#C2473A"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": "label-4",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [-73.9519, 40.7745]
     },
     "properties": {
       "name": "To the right",
       "@show-label": true,
       "@label-placement": "right"
-    }
-  },
-  {
-    "type": "Feature",
-    "id": "label-3",
-    "geometry": {
-      "type": "Point",
-      "coordinates": [-73.9531, 40.7745]
-    },
-    "properties": {
-      "name": "Bigger, black, in color",
-      "@show-label": true,
-      "@label-size": 17,
-      "@label-weight": "black",
-      "@label-color": "#C2473A",
-      "@fill": "#C2473A"
     }
   }
 ]

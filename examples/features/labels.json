@@ -15,10 +15,10 @@
     },
     "bounds": null,
     "initialBounds": [
-      -73.95862,
-      40.77378,
-      -73.95238,
-      40.77522
+      -73.96018,
+      40.77342,
+      -73.95082,
+      40.77558
     ],
     "scrollZoom": true
   },
@@ -40,7 +40,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.9579,
+          -73.9591,
+          40.7745
+        ]
+      },
+      "properties": {
+        "name": "To the left",
+        "@show-label": true,
+        "@label-placement": "left"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "label-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9567,
           40.7745
         ]
       },
@@ -51,11 +67,31 @@
     },
     {
       "type": "Feature",
-      "id": "label-2",
+      "id": "label-3",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.9555,
+          -73.9543,
+          40.7745
+        ]
+      },
+      "properties": {
+        "name": "Below, bigger, in color",
+        "@show-label": true,
+        "@label-placement": "bottom",
+        "@label-size": 17,
+        "@label-weight": "black",
+        "@label-color": "#C2473A",
+        "@fill": "#C2473A"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "label-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9519,
           40.7745
         ]
       },
@@ -63,25 +99,6 @@
         "name": "To the right",
         "@show-label": true,
         "@label-placement": "right"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "label-3",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.9531,
-          40.7745
-        ]
-      },
-      "properties": {
-        "name": "Bigger, black, in color",
-        "@show-label": true,
-        "@label-size": 17,
-        "@label-weight": "black",
-        "@label-color": "#C2473A",
-        "@fill": "#C2473A"
       }
     }
   ]
