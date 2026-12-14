@@ -1,6 +1,6 @@
 # Map
 
-_Last updated December 2, 2026_
+_Last updated December 12, 2026_
 
 > A map is one JSON object, holding its own fields and its features.
 
@@ -95,7 +95,7 @@ editor has it, and so can a map sent to the
 | --- | --- |
 | `name` | What the basemap is called, up to 60 characters. Required. |
 | `description` | What it's for, up to 500 characters. |
-| `base` | The basemap it starts from: `streets`, `light`, `gray` or `dark`. Required. |
+| `base` | The basemap it starts from: `streets`, `light`, `gray`, `dark` or `terrain`. Required. |
 | `customizations` | What it changes, by control. Each control can have a `color` (`"#RRGGBB"`), an `opacity` from 0 to 1, and `visible`, as the table below says. Required, and can be `{}`. |
 
 With `customBasemap`, the map's `basemap` can name the saved basemap by
@@ -128,6 +128,8 @@ which don't draw what they style:
 | `water_labels` | Water names | `color`, `visible` |  |
 | `address_labels` | House numbers | `color`, `visible` |  |
 | `label_outlines` | Label outlines | `color` |  |
+| `hillshade` | Hillshade | `color`, `opacity`, `visible` | Streets, Light, Gray, Dark |
+| `contours` | Contour lines | `color`, `opacity`, `visible` | Streets, Light, Gray, Dark |
 | `shields` | Highway shields | `visible` |  |
 | `pois` | Points of interest | `color`, `visible` | Light, Gray, Dark |
 
@@ -147,7 +149,7 @@ One of squidmaps' own basemaps, by name.
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
 | `type` | `"SQUIDMAPS"` | Yes |  |
-| `style` | `"streets" \| "light" \| "gray" \| "dark"` | Yes | Which of squidmaps' basemaps. |
+| `style` | `"streets" \| "light" \| "gray" \| "dark" \| "terrain"` | Yes | Which of squidmaps' basemaps. |
 | `opacity` | `number` (0 to 1) | No, `1` | From 0 (invisible) to 1 (opaque). |
 | `labelVisibility` | `boolean` | No, `true` | Whether the basemap's own labels are shown. |
 

@@ -126,7 +126,8 @@
                 "streets",
                 "light",
                 "gray",
-                "dark"
+                "dark",
+                "terrain"
               ],
               "description": "Which of squidmaps' basemaps."
             },
