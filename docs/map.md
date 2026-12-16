@@ -75,6 +75,29 @@ editor has it, and so can a map sent to the
 
 ```json
 {
+  "name": "Blueprint",
+  "description": "Starts from Dark: deep blue land, navy water, pale blue roads, and no buildings.",
+  "base": "dark",
+  "customizations": {
+    "land": { "color": "#1C3D63" },
+    "water": { "color": "#0F2742" },
+    "parks": { "color": "#22507A" },
+    "buildings": { "visible": false },
+    "highways": { "color": "#BFE0FF" },
+    "major_roads": { "color": "#8EC1F0" },
+    "streets": { "color": "#4D7DAD" },
+    "road_outlines": { "color": "#1C3D63" },
+    "city_labels": { "color": "#DCEBFA" },
+    "neighborhood_labels": { "color": "#9CC3E8" },
+    "street_labels": { "color": "#9CC3E8" },
+    "water_labels": { "color": "#6E9CC9" },
+    "label_outlines": { "color": "#0F2742" }
+  }
+}
+```
+
+```json
+{
   "name": "Harbor ferries",
   "basemap": { "type": "CUSTOM", "labelVisibility": false },
   "customBasemap": {

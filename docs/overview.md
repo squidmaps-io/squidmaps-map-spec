@@ -59,25 +59,12 @@ visitors see it, then as its document.
       "min": 12,
       "max": 18
     },
-    "bounds": [
-      -74.02,
-      40.7,
-      -73.95,
-      40.75
-    ],
-    "initialBounds": [
-      -74,
-      40.715,
-      -73.97,
-      40.74
-    ],
+    "bounds": [-74.02, 40.7, -73.95, 40.75],
+    "initialBounds": [-74, 40.715, -73.97, 40.74],
     "scrollZoom": true
   },
   "view": {
-    "center": [
-      -73.985,
-      40.727
-    ],
+    "center": [-73.985, 40.727],
     "zoom": 15
   },
   "legend": {
@@ -125,10 +112,7 @@ visitors see it, then as its document.
       "id": "abraco",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.986645,
-          40.726721
-        ]
+        "coordinates": [-73.986645, 40.726721]
       },
       "properties": {
         "name": "Abraço",
@@ -149,30 +133,7 @@ visitors see it, then as its document.
       "id": "tompkins",
       "geometry": {
         "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -73.982288,
-              40.727809
-            ],
-            [
-              -73.979992,
-              40.726849
-            ],
-            [
-              -73.981247,
-              40.725085
-            ],
-            [
-              -73.983543,
-              40.726028
-            ],
-            [
-              -73.982288,
-              40.727809
-            ]
-          ]
-        ]
+        "coordinates": [[[-73.982288, 40.727809], [-73.979992, 40.726849], [-73.981247, 40.725085], [-73.983543, 40.726028], [-73.982288, 40.727809]]]
       },
       "properties": {
         "name": "Tompkins Square Park",
