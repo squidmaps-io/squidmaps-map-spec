@@ -72,8 +72,6 @@ report a problem or suggest a change, open an
 [issue](https://github.com/squidmaps-io/squidmaps-map-spec/issues), or write
 to support@squidmaps.io.
 
-squidmaps is in beta, so the spec may still change.
-
 ## License
 
 [MIT](LICENSE)
