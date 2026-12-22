@@ -8,6 +8,7 @@ _Last updated December 12, 2026_
 
 | Field | Type | Required | Description |
 | --- | --- | --- | --- |
+| `$schema` | `string` | No | The spec's JSON Schema, for editors and other tools to check the map against: "https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json". Optional, and not kept with the map; exports include it. |
 | `name` | `string` (1 to 100 characters) | Yes | Shown at the top of the map's page and in link previews. Its page's address is made from it. |
 | `description` | `string` (at most 100000 characters) | Yes | Markdown, shown under the name in the panel over the published map. HTML is escaped. |
 | `kind` | `MapKind` | No | What the map is: "map", features over a basemap, or "image", one picture (its only feature, an image) on a background color, for showing a map made elsewhere. An image map has no basemap, and the editor and map lists treat it as a picture. Left out, it's "map". |

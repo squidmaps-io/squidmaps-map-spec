@@ -147,13 +147,43 @@ visitors see it, then as its document.
 }
 ```
 
-## Generated from the spec
+## Version and JSON Schema
 
-These pages are generated from the spec's source, so they always describe
-the current version. The same spec is published on GitHub, in
+This is version 1.0 of the map spec. These pages are generated
+from the spec's source, so they always describe the current version. The
+same spec is published on GitHub, in
 [squidmaps-io/squidmaps-map-spec](https://github.com/squidmaps-io/squidmaps-map-spec), as
-[JSON Schema](https://github.com/squidmaps-io/squidmaps-map-spec/blob/main/schema/map.schema.json) for validating maps in other tools, with example
-maps.
+JSON Schema for validating maps in your own tools, with example maps:
+
+```text
+https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json
+```
+
+[The JSON Schema (1.0)](https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json)
+
+A map can name the schema as its `$schema`, so editors like VS Code check it
+and suggest its fields as you type. Maps you download from squidmaps include
+it, and squidmaps accepts it anywhere it takes a map:
+
+```json
+{
+  "$schema": "https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json",
+  "name": "Coffee in the East Village",
+  "features": []
+}
+```
+
+### How versions work
+
+The spec has a major and a minor version. A minor version, like 1.1, only
+adds to the spec, so maps made for an earlier one stay valid. A major
+version, like 2.0, may change or remove what maps use; its schema would be
+published at a new address, listed here. The address above always describes
+the latest 1.x.
+
+| Version | Date | Changes |
+| --- | --- | --- |
+| 1.0 | December 21, 2026 | The first versioned release. |
 
 ## Reference
 

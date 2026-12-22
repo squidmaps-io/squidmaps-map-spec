@@ -1,9 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json",
-  "title": "Map",
+  "$comment": "squidmaps map spec 1.0: https://squidmaps.io/docs/spec",
   "type": "object",
   "properties": {
+    "$schema": {
+      "description": "The spec's JSON Schema, for editors and other tools to check the map against: \"https://raw.githubusercontent.com/squidmaps-io/squidmaps-map-spec/main/schema/map.schema.json\". Optional, and not kept with the map; exports include it.",
+      "type": "string"
+    },
     "name": {
       "type": "string",
       "minLength": 1,
@@ -100,7 +104,8 @@
     "features"
   ],
   "additionalProperties": false,
-  "description": "One map: its details, how it's viewed, and its features.",
+  "title": "squidmaps map",
+  "description": "One squidmaps map, in version 1.0 of the squidmaps map spec: its details, how it's viewed, and its features. https://squidmaps.io/docs/spec",
   "$defs": {
     "MapKind": {
       "type": "string",
