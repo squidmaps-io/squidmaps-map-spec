@@ -1,6 +1,6 @@
 # Map
 
-_Last updated December 12, 2026_
+_Last updated December 23, 2026_
 
 > A map is one JSON object, holding its own fields and its features.
 
@@ -72,7 +72,8 @@ to the map owner's account by its `id`. A map can't use anyone else's. Its color
 map document. To carry them with it, add `customBasemap` beside the map's
 other fields, with the basemap's definition. A map exported from the
 editor has it, and so can a map sent to the
-[ephemeral maps API](https://squidmaps.io/docs/api/ephemeral-maps#with-a-custom-basemap).
+[ephemeral maps API](https://squidmaps.io/docs/api/ephemeral-maps#with-a-custom-basemap), or to
+[one of your maps](https://squidmaps.io/docs/api/maps#with-a-custom-basemap), where it's saved to your account.
 
 ```json
 {
