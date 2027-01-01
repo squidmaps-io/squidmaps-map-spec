@@ -189,43 +189,6 @@ A custom basemap: one of squidmaps' basemaps with its colors and layers changed,
 | `opacity` | `number` (0 to 1) | No, `1` | From 0 (invisible) to 1 (opaque). |
 | `labelVisibility` | `boolean` | No, `true` | Whether the basemap's own labels are shown. |
 
-#### `type: "STYLE"`
-
-A MapLibre style, by its style JSON's URL.
-
-| Field | Type | Required | Description |
-| --- | --- | --- | --- |
-| `type` | `"STYLE"` | Yes |  |
-| `name` | `string` (1 to 100 characters) | Yes | What the editor calls the basemap. |
-| `url` | `string` (a URL) | Yes | Where the basemap is served. |
-| `opacity` | `number` (0 to 1) | No, `1` | From 0 (invisible) to 1 (opaque). |
-| `provider` | `string` | No | Who provides the style, for credit. |
-
-#### `type: "XYZ"`
-
-Raster tiles, by a URL template with {z}, {x} and {y} in it.
-
-| Field | Type | Required | Description |
-| --- | --- | --- | --- |
-| `type` | `"XYZ"` | Yes |  |
-| `name` | `string` (1 to 100 characters) | Yes | What the editor calls the basemap. |
-| `url` | `string` (a URL) | Yes | Where the basemap is served. |
-| `opacity` | `number` (0 to 1) | No, `1` | From 0 (invisible) to 1 (opaque). |
-| `token` | `string` | No | An access token for the tiles, if they need one. |
-| `tms` | `boolean` | No, `false` | Whether tile rows count up from the south (TMS). |
-
-#### `type: "TILEJSON"`
-
-Raster tiles described by a TileJSON URL.
-
-| Field | Type | Required | Description |
-| --- | --- | --- | --- |
-| `type` | `"TILEJSON"` | Yes |  |
-| `name` | `string` (1 to 100 characters) | Yes | What the editor calls the basemap. |
-| `url` | `string` (a URL) | Yes | Where the basemap is served. |
-| `opacity` | `number` (0 to 1) | No, `1` | From 0 (invisible) to 1 (opaque). |
-| `token` | `string` | No | An access token for the tiles, if they need one. |
-
 ### Extent
 
 Where the published map opens, and how far visitors can zoom and pan it.
